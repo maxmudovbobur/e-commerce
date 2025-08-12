@@ -96,6 +96,7 @@ function Home() {
       <div className="Home">
         <div className="home">
           <p>Woman’s Fashion </p>
+          <p>xaaa</p>
           <p>Men’s Fashion</p>
           <p>Electronics</p>
           <p>Home & Lifestyle</p>
