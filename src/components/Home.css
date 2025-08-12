@@ -1,0 +1,317 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Home{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+.home p{
+  font-size: 20px;
+  line-height: 40px;
+  margin-left: 70px;
+}
+.home1{
+  width: 850px;
+  margin-right: 70px;
+}
+
+
+
+
+
+
+
+.Soat{
+  display: flex;
+  align-items: center;
+  margin-left: 155px;
+  margin-top: 30px;
+}
+.soat {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 20px;
+  margin-left: 60px;
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.time-box p {
+  font-size: 14px;
+  color: black;
+
+  font-weight: 500;
+}
+
+.time-box span {
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+}
+
+.strelka{
+  margin-left: 600px;
+}
+.strelka button {
+  border-radius: 100px;
+  border: none;
+}
+
+.strelka button svg{
+  width: 60px;
+}
+
+
+
+
+
+
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.cards {
+  height: 450px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.cards img {
+  width: 178px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.view-btn {
+  width: 150px;
+  height: 35px;
+  margin-left: 625px;
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+.lake {
+  display: flex;
+  gap: 12px;
+}
+
+.like1 button{
+border-radius: 15px;
+border: none;
+}
+.like2 button{
+border-radius: 15px;
+border: none;
+}
+
+.view-btn:hover {
+  background-color: #e05500;
+}
+
+
+.cards {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+
+
+
+
+
+.containerr2{
+  display: flex;
+  align-items: center;
+  margin-left: 155px;
+  gap: 805px;
+}
+.butt button{
+  border-radius: 100px;
+  border: none;
+}
+
+.butt button svg{
+  width: 60px;
+}
+
+.category {
+  display: flex;
+  gap: 60px;             
+  padding: 20px;
+  margin-left: 60px;
+  margin-top: 50px;
+}
+
+.bir {
+  border: 2px solid black;
+  width: 170px;
+  height: 145px;
+  border-radius: 8px;
+}
+
+.bir svg {
+  width: 56px;
+  height: 56px;
+  margin-top: 30px;
+}
+
+.bir p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+  text-align: center;
+  user-select: none;
+  margin-top: 20px;
+}
+
+.component{
+  display: flex;
+  align-items: center;
+  margin-left: 155px;
+  gap: 135px;
+  margin-top: 70px;
+}
+.btn button{
+  width: 150px;
+  height: 35px;
+  margin-left: 625px;
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn button:hover{
+  background: #d85402;
+}
+
+
+
+
+
+
+.contiiner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.cardss {
+  height: 350px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.cardss img {
+  width: 178px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.view-btn {
+  width: 150px;
+  height: 35px;
+  margin-left: 625px;
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.lakes {
+  display: flex;
+  gap: 12px;
+}
+
+.likes1 button{
+border-radius: 15px;
+border: none;
+}
+.likes2 button{
+border-radius: 15px;
+border: none;
+}
+
+.view-btn:hover {
+  background-color: #e05500;
+}
+
+
+.cardss {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.discount-badge2 {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
